@@ -1,0 +1,1278 @@
+<header class="navbar" id="navbar">
+  <div class="navbar-row">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="Blue_Minimal_Travel_Business_Logo-removebg-preview.png" alt="Servixo Logo" />
+    </div>
+
+    <!-- Menu Toggle (Mobile) -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+
+  <!-- Navigation Links -->
+  <nav class="nav-center" id="nav-center">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="services.html">Services</a>
+      </li>
+      
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- CTA Area -->
+  <div class="cta-area">
+<!-- WhatsApp Button with Text -->
+<a href="https://wa.me/923116377509?text=Hi%2C%20I'm%20interested%20in%20your%20services." 
+   target="_blank" 
+   class="whatsapp-link" 
+   title="Chat on WhatsApp">
+   <i class="fab fa-whatsapp"></i>
+   <span>Chat Now</span>
+</a>
+
+    <a href="#contact" class="cta-btn">Book Appointment</a>
+  </div>
+</header>
+
+<style>
+/* ========================
+Navbar - Compact with Big Logo
+======================== */
+header.navbar {
+  position: fixed;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+  padding: 4px 24px;
+  background: transparent;
+  backdrop-filter: blur(0);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: none;
+  transition: all 0.4s ease;
+  z-index: 999;
+  height: 80px;
+}
+
+/* Scroll Background */
+header.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.295);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  height: 80px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: flex-start;
+  height: 80px;
+  overflow: visible;
+}
+.logo img {
+  height: 260px;
+  width: auto;
+  display: block;
+  margin-top: -90px;
+}
+/* Mobile Logo */
+@media (max-width: 768px) {
+  .logo img {
+    height: 40px;
+    margin-top: 0;
+  }
+}
+
+/* Navigation */
+.nav-center { display: flex; align-items: center; gap: 36px; }
+.nav-links { display: flex; list-style: none; gap: 28px; }
+.nav-links li a {
+  color: #cccccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.nav-links li a:hover { color: #0077ff; }
+
+/* Dropdown */
+.dropdown:hover > .dropdown-menu { display: block; }
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 34px;
+  left: 0;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  min-width: 180px;
+  z-index: 100;
+}
+.dropdown-menu li a { padding: 10px 16px; color: #333; }
+.dropdown-menu li a:hover { background: #f0f8ff; color: #0077ff; }
+
+/* ========================
+CTA Area
+======================== */
+.cta-area {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+/* WhatsApp Button - Compact Premium Style */
+.whatsapp-link {
+  background: linear-gradient(135deg, #25D366, #1ebe57);
+  color: #fff;
+  padding: 10px 20px;  /* smaller padding */
+  border-radius: 50px;
+  font-size: 0.9rem;   /* slightly smaller text */
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;           /* tighter gap */
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+  transition: all 0.4s ease, background 0.6s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Icon Styling */
+.whatsapp-link i {
+  font-size: 1.2rem;   /* smaller icon */
+  transition: transform 0.4s ease;
+}
+
+/* Hover Effect */
+.whatsapp-link:hover {
+  background: linear-gradient(135deg, #1ebe57, #128c7e);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 22px rgba(18, 140, 126, 0.45);
+}
+
+/* Icon Rotation on Hover */
+.whatsapp-link:hover i {
+  transform: rotate(20deg) scale(1.15);
+}
+
+/* Shiny Overlay Animation */
+.whatsapp-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-25deg);
+  transition: all 0.6s ease;
+}
+
+.whatsapp-link:hover::before {
+  left: 130%;
+}
+
+/* Glow Animation */
+.whatsapp-link::after {
+  content: "";
+  position: absolute;
+  border-radius: 50px;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.55);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.whatsapp-link:hover::after {
+  opacity: 1;
+}
+
+
+
+/* CTA Button - Compact Premium Style */
+.cta-btn {
+  background: linear-gradient(135deg, #0077ff, #00c6ff);
+  color: #fff;
+  padding: 10px 22px;   /* compact padding */
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;    /* smaller font size */
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,136,255,0.25);
+  transition: all 0.35s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05); /* lighter scale */
+  box-shadow: 0 6px 18px rgba(0,136,255,0.35);
+}
+
+/* Mobile */
+.menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; color:#333; }
+@media (max-width: 768px) {
+  .nav-center, .cta-area { display: none; width: 100%; }
+  .menu-toggle { display: block; }
+  .navbar.active .nav-center,
+  .navbar.active .cta-area { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: flex-start; 
+    background: #fff; 
+    padding: 12px 16px; 
+    border-radius: 10px; 
+    margin-top: 10px; 
+    gap: 10px; 
+  }
+  .navbar.active .cta-btn { width: 100%; text-align:center; }
+  .logo img { height: 30px; }
+}
+</style>
+
+<script>
+const navbar = document.getElementById('navbar');
+const toggle = document.getElementById('menu-toggle');
+
+toggle.addEventListener('click', () => {
+  navbar.classList.toggle('active');
+  toggle.classList.toggle('active');
+});
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 20) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+});
+</script>
+
+
+
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const navbar = document.getElementById('navbar');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navMenu.classList.toggle('active');
+});
+
+// Transparent/Solid toggle on scroll
+window.addEventListener('scroll', () => {
+  if(window.scrollY > 30){
+    navbar.classList.add('solid');
+    navbar.classList.remove('transparent');
+  } else {
+    navbar.classList.add('transparent');
+    navbar.classList.remove('solid');
+  }
+});
+</script>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Travel Search</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+<style>
+  /* ---------------- RESET ---------------- */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: 'Inter', sans-serif; background: #f9f9fb; color: #1a1a1a; }
+
+  /* ---------------- HERO SECTION ---------------- */
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 90vh;
+    background: url('pexels-gryziu-30933345.jpg') center/cover no-repeat;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content:"";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, rgba(0,0,0,0.35), rgba(0,0,0,0.55));
+    z-index:1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index:2;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 20px;
+  }
+
+  .hero-content small {
+    color: #5a7cff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.95rem;
+    display:block;
+    margin-bottom:0.8rem;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height:1.2;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1.15rem;
+    line-height:1.7;
+    margin-bottom: 2rem;
+    color: #f0f0f0;
+  }
+
+  .hero-content .btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: #5a7cff;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(90,124,255,0.3);
+    transition: all 0.35s ease;
+  }
+
+  .hero-content .btn:hover {
+    background: #425dcc;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(90,124,255,0.35);
+  }
+
+  /* ---------------- SEARCH SECTION (Landscape Style) ---------------- */
+  .search-section {
+    padding: 1.8rem 2%;
+    background: linear-gradient(145deg, #ffffff, #fcfdff);
+    border-radius: 25px;
+    max-width: 950px; 
+    margin: -60px auto 4rem; 
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index:2;
+    transition: all 0.3s ease;
+  }
+
+  .search-section:hover {
+    box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+  }
+
+  .search-section small {
+    flex-basis: 100%;
+    margin-bottom: 0.2rem;
+    font-weight: 600;
+    color: #5a7cff;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .search-section h2 {
+    flex-basis: 100%;
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-align: left;
+  }
+
+  .search-form {
+    display: flex;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    flex: 1 1 100%;
+    align-items: center;
+  }
+
+  .form-group {
+    flex: 1 1 180px;
+    max-width: 220px;
+    position: relative;
+    transition: transform 0.3s ease;
+  }
+
+  .form-group:hover { transform: translateY(-2px); }
+
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: #5a7cff;
+    box-shadow: 0 6px 18px rgba(90,124,255,0.2);
+  }
+
+  .form-group i {
+    position: absolute;
+    right: 12px;
+    top:50%;
+    transform: translateY(-50%);
+    color: #5a7cff;
+    font-size: 1rem;
+  }
+
+  .search-form button {
+    flex: 1 1 140px;
+    padding: 0.7rem 1.8rem;
+    background: #5a7cff;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    box-shadow: 0 6px 18px rgba(90,124,255,0.3);
+  }
+
+  .search-form button:hover {
+    background: #4763d1;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(90,124,255,0.35);
+  }
+
+  /* ---------------- RESPONSIVE ---------------- */
+  @media(max-width: 992px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .hero-content p { font-size: 1rem; }
+    .search-section { margin: -50px 4% 3rem; padding: 1.5rem 3%; }
+    .search-section h2 { font-size: 1.5rem; }
+  }
+
+  @media(max-width: 600px) {
+    .hero-content h1 { font-size: 2rem; }
+    .hero-content p { font-size: 0.95rem; }
+    .hero-content .btn { padding: 0.8rem 2rem; font-size: 0.95rem; }
+    .search-section { flex-direction: column; padding: 1.5rem 4%; text-align: center; }
+    .search-section h2, .search-section small { text-align: center; }
+    .search-form { flex-direction: column; gap: 0.6rem; }
+    .form-group, .search-form button { max-width: 100%; width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <small>Explore the World</small>
+    <h1>Your Adventure Awaits</h1>
+    <p>Discover breathtaking destinations, experience local cultures, and create unforgettable memories with our curated travel experiences.</p>
+    <a href="#book" class="btn">Book Now</a>
+  </div>
+</section>
+
+<!-- SEARCH SECTION -->
+<section class="search-section">
+  <small>Plan Your Journey</small>
+  <h2>Find Your Perfect Trip</h2>
+  <form class="search-form">
+    <div class="form-group">
+      <input type="text" placeholder="Destination">
+      <i class="fas fa-map-marker-alt"></i>
+    </div>
+    <div class="form-group">
+      <input type="date">
+      <i class="fas fa-calendar-alt"></i>
+    </div>
+    <div class="form-group">
+      <input type="date">
+      <i class="fas fa-calendar-alt"></i>
+    </div>
+    <div class="form-group">
+      <select>
+        <option selected disabled>Travelers</option>
+        <option>1 Traveler</option>
+        <option>2 Travelers</option>
+        <option>3 Travelers</option>
+        <option>4+ Travelers</option>
+      </select>
+      <i class="fas fa-user-friends"></i>
+    </div>
+    <button type="submit">Search Trips</button>
+  </form>
+</section>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel CTA Section</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f9f9fb;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    padding: 8rem 5%;
+    color: #fff;
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), 
+                url('pexels-mati-angulo-330211-930595.jpg') center/cover no-repeat;
+    border-radius: 20px;
+    max-width: 1200px;
+    margin: 4rem auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+
+  .cta-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+  }
+
+  .cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeSlideUp 1s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  @keyframes fadeSlideUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .cta-content small {
+    display: block;
+    color: #5a7cff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .cta-content h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0.5rem 0 1rem;
+    line-height: 1.2;
+  }
+
+  .cta-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    color: #f0f0f0;
+  }
+
+  .cta-content .btn {
+    display: inline-block;
+    background: #5a7cff;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 1rem 2.8rem;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 10px 28px rgba(90,124,255,0.25);
+    transition: all 0.35s ease;
+  }
+
+  .cta-content .btn:hover {
+    background: #4763d1;
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 14px 36px rgba(90,124,255,0.35);
+  }
+
+  /* Optional floating circles for premium look */
+  .cta-section::before,
+  .cta-section::after {
+    content:"";
+    position: absolute;
+    border-radius: 50%;
+    z-index: 0;
+    opacity: 0.15;
+    transition: all 0.4s ease;
+  }
+
+  .cta-section::before {
+    width: 350px;
+    height: 350px;
+    background: #5a7cff;
+    top: -100px;
+    left: -80px;
+  }
+
+  .cta-section::after {
+    width: 250px;
+    height: 250px;
+    background: #4763d1;
+    bottom: -60px;
+    right: -60px;
+  }
+
+  /* Responsive */
+  @media(max-width: 992px) {
+    .cta-content h2 { font-size: 2.4rem; }
+    .cta-content p { font-size: 1rem; }
+  }
+
+  @media(max-width: 600px) {
+    .cta-section { padding: 5rem 3%; border-radius: 15px; }
+    .cta-content h2 { font-size: 2rem; }
+    .cta-content p { font-size: 0.95rem; }
+    .cta-content .btn { width: 100%; text-align: center; padding: 0.9rem 0; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cta-section">
+  <div class="cta-content">
+    <small>Ready for Your Next Adventure?</small>
+    <h2>Book Your Dream Vacation Today</h2>
+    <p>Embark on unforgettable journeys that you'll cherish forever. Discover destinations tailored just for you.</p>
+    <a href="#tours" class="btn">Explore Tours</a>
+  </div>
+</section>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Gallery</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9fb;
+  color: #333;
+}
+
+/* Gallery Section */
+.gallery-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f9f9fb;
+}
+
+.gallery-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;       /* slightly bigger for elegance */
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;          /* darker, premium look */
+  letter-spacing: 1px;     /* subtle spacing for sophistication */
+  line-height: 1.2;
+}
+
+.gallery-section p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.15rem;       /* more readable */
+  color: #555;              /* soft contrast */
+  margin-bottom: 60px;
+  line-height: 1.7;         /* airy and elegant */
+  max-width: 700px;         /* keeps paragraph centered and neat */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Gallery Item */
+.gallery-item {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(90,124,255,0.25), rgba(0,0,0,0.5));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-overlay h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.gallery-overlay p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media(max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-section h2 {
+    font-size: 1.8rem;
+  }
+  .gallery-overlay h3 {
+    font-size: 1.3rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<section class="gallery-section">
+  <h2>Explore the World Like Never Before</h2>
+  <p>Embark on extraordinary journeys curated just for you. Discover breathtaking destinations, hidden gems, and experiences that will stay with you forever.</p>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="pexels-ruiyang-zhang-915467-3204950.jpg" alt="China">
+      <div class="gallery-overlay">
+        <h3>China</h3>
+        <p>The land of traditions & modern wonders</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="pexels-pixabay-162031.jpg" alt="Dubai">
+      <div class="gallery-overlay">
+        <h3>Dubai</h3>
+        <p>Experience luxury and futuristic architecture</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="pexels-pixabay-433989.jpg" alt="Malaysia">
+      <div class="gallery-overlay">
+        <h3>Malaysia</h3>
+        <p>Tropical paradise with vibrant culture</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff00;
+      color: #333;
+    }
+
+    .gallery-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .gallery-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #111;
+    }
+
+    .gallery-section p {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(255, 255, 255, 0);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      display: block;
+      border-radius: 16px;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(192, 192, 192, 0.452) 0%,
+    rgba(212, 212, 212, 0.363) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-overlay h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.gallery-overlay p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="gallery-section">
+    <h2>Our Most Popular Tours</h2>
+    <p>Discover the experiences travelers love the most. From hidden gems to iconic destinations, these carefully curated tours promise unforgettable memories and seamless adventures.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="pexels-recep-akgun-1238188529-31757065.jpg" alt="China">
+        <div class="gallery-overlay">China</div>
+      </div>
+      <div class="gallery-item">
+        <img src="pexels-jimmy-teoh-294331-2402000.jpg" alt="Dubai">
+        <div class="gallery-overlay">Dubai</div>
+      </div>
+      <div class="gallery-item">
+        <img src="pexels-andrea-durey-498853-1212956.jpg" alt="Malaysia">
+        <div class="gallery-overlay">singapore</div>
+      </div>
+
+    </div>
+  </section>
+
+<section class="testimonials-section">
+  <div class="container">
+    <small>Our Happy Travelers</small>
+    <h2>What Our Customers Say</h2>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer">
+        <h3>Jane Doe</h3>
+        <span class="role">Traveler, Explorer</span>
+        <div class="stars">★★★★★</div>
+        <p>"The Bali trip was unforgettable! Everything was perfectly organized and the experiences were beyond my expectations."</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Customer">
+        <h3>John Smith</h3>
+        <span class="role">Adventure Seeker</span>
+        <div class="stars">★★★★★</div>
+        <p>"Amazing destinations and incredible service. I felt safe and cared for throughout my entire journey."</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Customer">
+        <h3>Emily Clark</h3>
+        <span class="role">Photographer</span>
+        <div class="stars">★★★★★</div>
+        <p>"I loved every moment of my tour. Beautiful scenery, friendly guides, and perfect timing. Highly recommended!"</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+        <h3>Michael Lee</h3>
+        <span class="role">Explorer</span>
+        <div class="stars">★★★★★</div>
+        <p>"Excellent planning and amazing customer service. Every detail was handled, making it stress-free and fun."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  .testimonials-section {
+    background: #f9f9fb;
+    padding: 80px 5%;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .testimonials-section small {
+    display: block;
+    color: #5a7cff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .testimonials-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #111;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 12px 28px rgba(255, 255, 255, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(255, 255, 255, 0.12);
+  }
+
+  .testimonial-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+
+  .testimonial-card h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #111;
+  }
+
+  .testimonial-card .role {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .testimonial-card .stars {
+    color: #ffb400;
+    margin-bottom: 15px;
+    font-size: 1rem;
+  }
+
+  .testimonial-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+  }
+
+  @media(max-width: 768px) {
+    .testimonials-section h2 {
+      font-size: 2rem;
+    }
+  }
+</style>
+
+
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h2 class="footer-logo">Travelio</h2>
+      <p>Explore the world with us. Premium tours, unforgettable experiences, and journeys tailored for every traveler.</p>
+      <div class="footer-social">
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Tours</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Popular Destinations</h3>
+      <ul>
+        <li><a href="#">Paris</a></li>
+        <li><a href="#">Bali</a></li>
+        <li><a href="#">Dubai</a></li>
+        <li><a href="#">Maldives</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Newsletter</h3>
+      <p>Subscribe for travel deals and updates.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Travelio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  .footer {
+    background: #ffffff;
+    color: #050505;
+    font-family: 'Inter', sans-serif;
+    padding: 60px 5% 20px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .footer-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #5a7cff;
+  }
+
+  .footer-column h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+
+  .footer-column p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #202020;
+  }
+
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-column ul li a {
+    color: #2e2e2e;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-column ul li a:hover {
+    color: #5a7cff;
+  }
+
+  .footer-social {
+    margin-top: 15px;
+  }
+
+  .footer-social a {
+    display: inline-block;
+    margin-right: 12px;
+    transition: transform 0.3s;
+  }
+
+  .footer-social a:hover img {
+    filter: invert(45%) sepia(93%) saturate(4000%) hue-rotate(212deg) brightness(95%) contrast(90%);
+    transform: scale(1.1);
+  }
+
+  .footer-social img {
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+
+  .newsletter-form {
+    display: flex;
+    margin-top: 10px;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 30px 0 0 30px;
+    outline: none;
+  }
+
+  .newsletter-form button {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    background: #5a7cff;
+    color: #222222;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .newsletter-form button:hover {
+    background: #4763d1;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid #2a2c4a;
+    text-align: center;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #292828;
+  }
+
+  @media(max-width: 600px){
+    .newsletter-form {
+      flex-direction: column;
+    }
+    .newsletter-form input, .newsletter-form button {
+      border-radius: 30px;
+      width: 100%;
+      margin-bottom: 8px;
+    }
+  }
+</style>
